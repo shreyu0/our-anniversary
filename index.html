@@ -1,0 +1,152 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+text-align:center;
+padding:20px;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+max-width:600px;
+}
+
+h1{
+color:#ff4d6d;
+font-size:2.5rem;
+margin-bottom:15px;
+}
+
+h2{
+margin:20px 0;
+color:#555;
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+color:#444;
+margin-bottom:15px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+#hidden{
+display:none;
+margin-top:20px;
+font-size:20px;
+color:#ff4d6d;
+font-weight:bold;
+}
+
+.timer{
+margin-top:20px;
+font-size:20px;
+font-weight:bold;
+color:#ff4d6d;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🫶 I'm Sorry ❤️</h1>
+
+<p>
+I know I was late today, and I'm truly sorry.
+You deserve my time, my attention, and my effort.
+I never want to make you feel unimportant.
+</p>
+
+<h2>🌸 Happy Anniversary Bala🌸</h2>
+
+<p>
+Thank you for being the most beautiful part of my life.
+Every smile, every laugh, and every moment with you
+has made my world brighter.
+I promise to keep loving you,
+respecting you, and making beautiful memories together.
+❤️
+</p>
+
+<div class="timer">
+Together Since:
+<div id="counter"></div>
+</div>
+
+<button onclick="showLove()">
+Click Here ❤️
+</button>
+
+<div id="hidden">
+No matter how late I am,
+I will always find my way back to you.
+Happy Anniversary, My Love! 🫶❤️🧿
+</div>
+
+</div>
+
+<script>
+
+const startDate = new Date("2026-06-12");
+
+function updateCounter(){
+const now = new Date();
+
+const diff = now - startDate;
+
+const days = Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("counter").innerHTML=
+days+" Days Together ❤️";
+}
+
+updateCounter();
+setInterval(updateCounter,1000);
+
+function showLove(){
+document.getElementById("hidden").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
+```
